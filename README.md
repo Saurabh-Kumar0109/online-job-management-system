@@ -24,7 +24,7 @@ The **Online Job Management System** is a comprehensive full-stack web applicati
 ## Technology Stack
 The system utilizes the Django Model-View-Template (MVT) architecture for a robust and scalable solution.
 
-<img width="716" height="331" alt="image" src="https://github.com/user-attachments/assets/d43c7f9e-00e3-439e-87d2-029324e0465c" />
+  <img width="716" height="331" alt="image" src="https://github.com/user-attachments/assets/d43c7f9e-00e3-439e-87d2-029324e0465c" />
 
 ---
 
@@ -33,7 +33,7 @@ Built using Django’s **Model-View-Template (MVT)** architectural pattern for s
 
 ### Key Models
 
-<img width="716" height="331" alt="image" src="https://github.com/user-attachments/assets/ea30969b-d1de-43b0-9e82-a82d7a7b13e9" />
+  <img width="716" height="331" alt="image" src="https://github.com/user-attachments/assets/ea30969b-d1de-43b0-9e82-a82d7a7b13e9" />
 
 ---
 
